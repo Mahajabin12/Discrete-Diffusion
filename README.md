@@ -1,4 +1,4 @@
-# IRES
+# IRES Dicrete Diffusion
 In Task 1 — Setup and Reproduction, I completed five main things:
 1. HPC setup: I created a Python environment on Lichtenberg and successfully tested the NVIDIA H100 GPU.
 2. Original models: I downloaded the IRES Prediction and Design repository and its pretrained checkpoints.
